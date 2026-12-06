@@ -6680,142 +6680,96 @@ export const generatedReviewItems = [
     "id": "202611::2611-2-2"
   },
   {
-    "messages": [
-      {
-        "message": "分類不在既有分類清單：溫故知新",
-        "type": "unknown-category",
-        "severity": "warning"
-      }
-    ],
+    "sourceSignature": "",
+    "slug": "202612-2612-2",
+    "date": "2026.12.10",
     "author": "文稿修潤 / 楊清雲",
-    "id": "202612::2612-2",
-    "image": "/assets/pixabay/pixabay-7302806.jpg?v=7302806",
     "category": "溫故知新",
-    "sourceSignature": "",
-    "date": "2026.12.10",
-    "excerpt": "何謂氣功？氣功就是去掌握原本無法直接控制的作用，看見看不見的東西。例如平時我們無法直接控制心跳，但練氣功就要看見這些無法控制的真相；身、心、靈所發生的一切，都要了了分明，清楚地活在當下。因為真…",
     "sourceId": "2612-2",
-    "title": "氣功學是閱讀生命的真相",
-    "sourceModified": "",
-    "status": "needs-review",
-    "issueId": "202612",
+    "image": "/assets/pixabay/pixabay-7302806.jpg?v=7302806",
+    "excerpt": "何謂氣功？氣功就是去掌握原本無法直接控制的作用，看見看不見的東西。例如平時我們無法直接控制心跳，但練氣功就要看見這些無法控制的真相；身、心、靈所發生的一切，都要了了分明，清楚地活在當下。因為真…",
+    "id": "202612::2612-2",
+    "messages": [
+      {
+        "type": "unknown-category",
+        "severity": "warning",
+        "message": "分類不在既有分類清單：溫故知新"
+      }
+    ],
     "file": "2612-2",
-    "slug": "202612-2612-2"
-  },
-  {
-    "messages": [
-      {
-        "message": "同一期內疑似重複文章標題：一切善就是一切覺——從生命原性到本心的建立",
-        "type": "possible-duplicate",
-        "severity": "warning"
-      }
-    ],
-    "author": "六早班 / 台中班",
-    "id": "202612::2612-3-4, 2612-3-4",
-    "image": "/assets/pixabay/pixabay-8499331.jpg?v=8499331",
-    "category": "如是我聞",
-    "sourceSignature": "",
-    "date": "2026.12.10",
-    "excerpt": "道心場四個元素有非常專業的底蘊，光是「正弦波」與「一切善的總和」，就夠你們研究一輩子了！你們總是用原來的認知解釋我的話，我舉一個例子，你就把那個例子當成定義。講一切善，慈悲只是舉例，正向思考也…",
-    "sourceId": "2612-3-4",
-    "title": "一切善就是一切覺——從生命原性到本心的建立",
     "sourceModified": "",
     "status": "needs-review",
-    "issueId": "202612",
-    "file": "2612-3-4, 2612-3-4",
-    "slug": "202612-2612-3-4"
+    "title": "氣功學是閱讀生命的真相",
+    "issueId": "202612"
   },
   {
-    "messages": [
-      {
-        "message": "同一期內疑似重複文章標題：讓自己成為小太陽——從五覺合一到生命的昇華",
-        "type": "possible-duplicate",
-        "severity": "warning"
-      }
-    ],
-    "author": "六早班 / 台中班",
-    "id": "202612::2612-3-5, 2612-3-5",
-    "image": "/assets/pixabay/pixabay-1854241.jpg?v=1854241",
-    "category": "如是我聞",
     "sourceSignature": "",
+    "slug": "202612-2612-5-1",
     "date": "2026.12.10",
-    "excerpt": "心外無物，就是覺外無物。心就是覺，覺就是心。人所有的生命經驗都離不開感受，眼、耳、鼻、舌、身接觸外界，心裡產生各種變化，這些都是你認識世界的入口。如果連自己的覺都不清楚，怎麼可能真正了解自己的…",
-    "sourceId": "2612-3-5",
-    "title": "讓自己成為小太陽——從五覺合一到生命的昇華",
-    "sourceModified": "",
-    "status": "needs-review",
-    "issueId": "202612",
-    "file": "2612-3-5, 2612-3-5",
-    "slug": "202612-2612-3-5"
-  },
-  {
-    "messages": [
-      {
-        "message": "分類不在既有分類清單：人間遊藝",
-        "type": "unknown-category",
-        "severity": "warning"
-      }
-    ],
     "author": "阿懋與屏 / 東學員",
-    "id": "202612::2612-5-1",
-    "image": "/assets/pixabay/pixabay-7739243.jpg?v=7739243",
     "category": "人間遊藝",
-    "sourceSignature": "",
-    "date": "2026.12.10",
-    "excerpt": "接到由尊堡邀約在駁二漾藝術節—後院療癒市集展演，我毫不考慮欣然答應，第一個直覺是我喜歡和年輕人一起共事，可以激盪出不同的創意，產生突破框架的效果。我也知道這是老天爺送來的歲末禮物。",
     "sourceId": "2612-5-1",
-    "title": "五感人間歲末在屏東",
-    "sourceModified": "",
-    "status": "needs-review",
-    "issueId": "202612",
+    "image": "/assets/pixabay/pixabay-7739243.jpg?v=7739243",
+    "excerpt": "接到由尊堡邀約在駁二漾藝術節—後院療癒市集展演，我毫不考慮欣然答應，第一個直覺是我喜歡和年輕人一起共事，可以激盪出不同的創意，產生突破框架的效果。我也知道這是老天爺送來的歲末禮物。",
+    "id": "202612::2612-5-1",
+    "messages": [
+      {
+        "type": "unknown-category",
+        "severity": "warning",
+        "message": "分類不在既有分類清單：人間遊藝"
+      }
+    ],
     "file": "2612-5-1",
-    "slug": "202612-2612-5-1"
+    "sourceModified": "",
+    "status": "needs-review",
+    "title": "五感人間歲末在屏東",
+    "issueId": "202612"
   },
   {
-    "messages": [
-      {
-        "message": "分類不在既有分類清單：人間遊藝",
-        "type": "unknown-category",
-        "severity": "warning"
-      }
-    ],
+    "sourceSignature": "",
+    "slug": "202612-2612-5-2",
+    "date": "2026.12.10",
     "author": "倪暐婷",
-    "id": "202612::2612-5-2",
-    "image": "/assets/pixabay/pixabay-7777164.jpg?v=7777164",
     "category": "人間遊藝",
-    "sourceSignature": "",
-    "date": "2026.12.10",
-    "excerpt": "因緣際會下，我們通過主辦單位 「後院」的徵選，有幸能參與除了台北，還有與高雄政府合作的駁二漾藝術節-後院療癒市集活動，活動有別於一般的市集，有藝術療癒、頌缽、手碟、芳香療癒、咖啡點心、按摩推拿…",
     "sourceId": "2612-5-2",
-    "title": "在變動中清楚感知一切",
-    "sourceModified": "",
-    "status": "needs-review",
-    "issueId": "202612",
-    "file": "2612-5-2",
-    "slug": "202612-2612-5-2"
-  },
-  {
+    "image": "/assets/pixabay/pixabay-7777164.jpg?v=7777164",
+    "excerpt": "因緣際會下，我們通過主辦單位 「後院」的徵選，有幸能參與除了台北，還有與高雄政府合作的駁二漾藝術節-後院療癒市集活動，活動有別於一般的市集，有藝術療癒、頌缽、手碟、芳香療癒、咖啡點心、按摩推拿…",
+    "id": "202612::2612-5-2",
     "messages": [
       {
-        "message": "分類不在既有分類清單：人間遊藝",
         "type": "unknown-category",
-        "severity": "warning"
+        "severity": "warning",
+        "message": "分類不在既有分類清單：人間遊藝"
       }
     ],
-    "author": "張尊堡",
-    "id": "202612::2612-5-3",
-    "image": "/assets/pixabay/pixabay-7779007.jpg?v=7779007",
-    "category": "人間遊藝",
-    "sourceSignature": "",
-    "date": "2026.12.10",
-    "excerpt": "遙望18世紀工業革命的起點，人類的文明不停地在各種事物上猛點加速鍵，深信只要把外務交給機械，總有一天能夠放下手中的鋤頭與針線，擁有更多屬於自己的時間。兩百多年過去，我們早已不滿足於身外之物，轉…",
-    "sourceId": "2612-5-3",
-    "title": "成為那盞燈、那個人",
+    "file": "2612-5-2",
     "sourceModified": "",
     "status": "needs-review",
-    "issueId": "202612",
+    "title": "在變動中清楚感知一切",
+    "issueId": "202612"
+  },
+  {
+    "sourceSignature": "",
+    "slug": "202612-2612-5-3",
+    "date": "2026.12.10",
+    "author": "張尊堡",
+    "category": "人間遊藝",
+    "sourceId": "2612-5-3",
+    "image": "/assets/pixabay/pixabay-7779007.jpg?v=7779007",
+    "excerpt": "遙望18世紀工業革命的起點，人類的文明不停地在各種事物上猛點加速鍵，深信只要把外務交給機械，總有一天能夠放下手中的鋤頭與針線，擁有更多屬於自己的時間。兩百多年過去，我們早已不滿足於身外之物，轉…",
+    "id": "202612::2612-5-3",
+    "messages": [
+      {
+        "type": "unknown-category",
+        "severity": "warning",
+        "message": "分類不在既有分類清單：人間遊藝"
+      }
+    ],
     "file": "2612-5-3",
-    "slug": "202612-2612-5-3"
+    "sourceModified": "",
+    "status": "needs-review",
+    "title": "成為那盞燈、那個人",
+    "issueId": "202612"
   },
   {
     "image": "/assets/articles/202107/202107-img-042.jpeg?v=44056",

@@ -1,5 +1,5 @@
 {
-  "totalChanged": 16,
+  "generatedAt": "2026-12-06T18:32:55.6753669Z",
   "changedFiles": [
     {
       "issueId": "202612",
@@ -15,14 +15,6 @@
       "relativePath": "202612/2612-3-1如是我聞261029-30四午、五晚.docx",
       "sourceId": "2612-3-1",
       "stableSignature": "v3|b9c11ea38452d7e044c5d598dea0400cea62131742bb50c4a45f6dcabc78de3f|",
-      "status": "new"
-    },
-    {
-      "issueId": "202612",
-      "fileName": "2612-3-1如是我聞261030五晚場函數與道心覺頻.docx",
-      "relativePath": "202612/新增資料夾/2612-3-1如是我聞261030五晚場函數與道心覺頻.docx",
-      "sourceId": "2612-3-1",
-      "stableSignature": "v3|c064a8d84ea5eb3a1938b778fffd3c8467106a00eacc7220b0a11747aec91d2b|",
       "status": "new"
     },
     {
@@ -51,32 +43,8 @@
     },
     {
       "issueId": "202612",
-      "fileName": "2612-3-4如是我聞261114-1六早台中.docx",
-      "relativePath": "202612/新增資料夾/2612-3-4如是我聞261114-1六早台中.docx",
-      "sourceId": "2612-3-4",
-      "stableSignature": "v3|5254c151d1620142ccb611a401c19a28dd71e066966a0a292bc2fb84b54ce518|",
-      "status": "new"
-    },
-    {
-      "issueId": "202612",
-      "fileName": "2612-3-4如是我聞261114六早台中合編.docx",
-      "relativePath": "202612/新增資料夾/2612-3-4如是我聞261114六早台中合編.docx",
-      "sourceId": "2612-3-4",
-      "stableSignature": "v3|78d793048c48b3cbf2237d30ee49a1608a432adc72af2a662bbacb351e10db7c|",
-      "status": "new"
-    },
-    {
-      "issueId": "202612",
       "fileName": "2612-3-5如是我聞261114-2六早台中.docx",
       "relativePath": "202612/2612-3-5如是我聞261114-2六早台中.docx",
-      "sourceId": "2612-3-5",
-      "stableSignature": "v3|f8deb78e0da3942f9889f0a7a2654c93809a7f35170267b92dd4322d01159d24|",
-      "status": "new"
-    },
-    {
-      "issueId": "202612",
-      "fileName": "2612-3-5如是我聞261114-2六早台中.docx",
-      "relativePath": "202612/新增資料夾/2612-3-5如是我聞261114-2六早台中.docx",
       "sourceId": "2612-3-5",
       "stableSignature": "v3|f8deb78e0da3942f9889f0a7a2654c93809a7f35170267b92dd4322d01159d24|",
       "status": "new"
@@ -130,6 +98,6 @@
       "status": "new"
     }
   ],
-  "generatedAt": "2026-12-06T18:24:48.9437112Z",
+  "totalChanged": 12,
   "cacheBaselineRebuilt": 0
 }
