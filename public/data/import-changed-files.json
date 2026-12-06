@@ -1,5 +1,4 @@
 {
-  "generatedAt": "2026-12-06T18:32:55.6753669Z",
   "changedFiles": [
     {
       "issueId": "202612",
@@ -14,7 +13,7 @@
       "fileName": "2612-3-1如是我聞261029-30四午、五晚.docx",
       "relativePath": "202612/2612-3-1如是我聞261029-30四午、五晚.docx",
       "sourceId": "2612-3-1",
-      "stableSignature": "v3|b9c11ea38452d7e044c5d598dea0400cea62131742bb50c4a45f6dcabc78de3f|",
+      "stableSignature": "v3|aa00782e9c5b05c8ad121c0bd94b8c4fa73560b52f4b936ad9fc72b504d8c2f4|",
       "status": "new"
     },
     {
@@ -98,6 +97,7 @@
       "status": "new"
     }
   ],
+  "generatedAt": "2026-12-06T18:46:56.3491018Z",
   "totalChanged": 12,
   "cacheBaselineRebuilt": 0
 }
