@@ -6680,6 +6680,29 @@ export const generatedReviewItems = [
     "id": "202611::2611-2-2"
   },
   {
+    "sourceSignature": "",
+    "issueId": "202612",
+    "id": "202612::2612-2",
+    "image": "/assets/pixabay/pixabay-7302806.jpg?v=7302806",
+    "messages": [
+      {
+        "message": "分類不在既有分類清單：溫故知新",
+        "type": "unknown-category",
+        "severity": "warning"
+      }
+    ],
+    "excerpt": "何謂氣功？氣功就是去掌握原本無法直接控制的作用，看見看不見的東西。例如平時我們無法直接控制心跳，但練氣功就要看見這些無法控制的真相；身、心、靈所發生的一切，都要了了分明，清楚地活在當下。因為真…",
+    "title": "氣功學是閱讀生命的真相",
+    "sourceModified": "",
+    "category": "溫故知新",
+    "author": "文稿修潤 / 楊清雲",
+    "status": "needs-review",
+    "date": "2026.12.10",
+    "file": "2612-2",
+    "slug": "202612-2612-2",
+    "sourceId": "2612-2"
+  },
+  {
     "image": "/assets/articles/202107/202107-img-042.jpeg?v=44056",
     "file": "/home/runner/work/_temp/source_articles/202107/2107-1編輯小語.docx",
     "sourceModified": "2021-07-07T06:48:07.0000000Z",
