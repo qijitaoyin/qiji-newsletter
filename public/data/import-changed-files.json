@@ -1,19 +1,28 @@
 {
+  "totalChanged": 16,
   "changedFiles": [
     {
       "issueId": "202612",
       "fileName": "2612-2閱讀生命真相140410四晚.docx",
       "relativePath": "202612/2612-2閱讀生命真相140410四晚.docx",
       "sourceId": "2612-2",
-      "stableSignature": "v3|32ee0aa21da97070a7c206f50bc2058d46348deb0e2c370baeb027bdbb5e875e|",
+      "stableSignature": "v3|f1ed080f78449bda7276ec891ff4fbb4b3602fc9b7609406c4787958d828d292|",
+      "status": "new"
+    },
+    {
+      "issueId": "202612",
+      "fileName": "2612-3-1如是我聞261029-30四午、五晚.docx",
+      "relativePath": "202612/2612-3-1如是我聞261029-30四午、五晚.docx",
+      "sourceId": "2612-3-1",
+      "stableSignature": "v3|b9c11ea38452d7e044c5d598dea0400cea62131742bb50c4a45f6dcabc78de3f|",
       "status": "new"
     },
     {
       "issueId": "202612",
       "fileName": "2612-3-1如是我聞261030五晚場函數與道心覺頻.docx",
-      "relativePath": "202612/2612-3-1如是我聞261030五晚場函數與道心覺頻.docx",
+      "relativePath": "202612/新增資料夾/2612-3-1如是我聞261030五晚場函數與道心覺頻.docx",
       "sourceId": "2612-3-1",
-      "stableSignature": "v3|e10afbfa426d647bc72bc4bd2c7b6eb7da50af2ceee992fce74320f27902eeef|",
+      "stableSignature": "v3|c064a8d84ea5eb3a1938b778fffd3c8467106a00eacc7220b0a11747aec91d2b|",
       "status": "new"
     },
     {
@@ -21,7 +30,7 @@
       "fileName": "2612-3-2如是我聞261103二早.docx",
       "relativePath": "202612/2612-3-2如是我聞261103二早.docx",
       "sourceId": "2612-3-2",
-      "stableSignature": "v3|0a10da265f5c969fad8bce93b2937bd885d8de2fbbd8c2460b61582918602744|",
+      "stableSignature": "v3|5e361c82518e3252577f239688c459522dca32c292684db986a3716c5e4dbae7|",
       "status": "new"
     },
     {
@@ -37,15 +46,23 @@
       "fileName": "2612-3-4如是我聞261114-1六早台中.docx",
       "relativePath": "202612/2612-3-4如是我聞261114-1六早台中.docx",
       "sourceId": "2612-3-4",
-      "stableSignature": "v3|bc724534e39d7b266a7e5b6a1bfe153d44553d430d5db2726ca47ecfd552b53e|",
+      "stableSignature": "v3|5254c151d1620142ccb611a401c19a28dd71e066966a0a292bc2fb84b54ce518|",
+      "status": "new"
+    },
+    {
+      "issueId": "202612",
+      "fileName": "2612-3-4如是我聞261114-1六早台中.docx",
+      "relativePath": "202612/新增資料夾/2612-3-4如是我聞261114-1六早台中.docx",
+      "sourceId": "2612-3-4",
+      "stableSignature": "v3|5254c151d1620142ccb611a401c19a28dd71e066966a0a292bc2fb84b54ce518|",
       "status": "new"
     },
     {
       "issueId": "202612",
       "fileName": "2612-3-4如是我聞261114六早台中合編.docx",
-      "relativePath": "202612/2612-3-4如是我聞261114六早台中合編.docx",
+      "relativePath": "202612/新增資料夾/2612-3-4如是我聞261114六早台中合編.docx",
       "sourceId": "2612-3-4",
-      "stableSignature": "v3|31422d4b3cf7cf4b335d02d5197086fe25c348ed443e0cd29b910a218416fa4a|",
+      "stableSignature": "v3|78d793048c48b3cbf2237d30ee49a1608a432adc72af2a662bbacb351e10db7c|",
       "status": "new"
     },
     {
@@ -53,27 +70,66 @@
       "fileName": "2612-3-5如是我聞261114-2六早台中.docx",
       "relativePath": "202612/2612-3-5如是我聞261114-2六早台中.docx",
       "sourceId": "2612-3-5",
-      "stableSignature": "v3|51964c039ab19336799235f12453935de97b071ffb634a48c5c00101a1a32ff0|",
+      "stableSignature": "v3|f8deb78e0da3942f9889f0a7a2654c93809a7f35170267b92dd4322d01159d24|",
       "status": "new"
     },
     {
       "issueId": "202612",
-      "fileName": "2612-3-5如是我聞261115日早.docx",
-      "relativePath": "202612/2612-3-5如是我聞261115日早.docx",
+      "fileName": "2612-3-5如是我聞261114-2六早台中.docx",
+      "relativePath": "202612/新增資料夾/2612-3-5如是我聞261114-2六早台中.docx",
       "sourceId": "2612-3-5",
-      "stableSignature": "v3|0c9f8b22c1e710a45b7c7e322fb7db32c6ef5e6134d91379c35306e8e2559428|",
+      "stableSignature": "v3|f8deb78e0da3942f9889f0a7a2654c93809a7f35170267b92dd4322d01159d24|",
       "status": "new"
     },
     {
       "issueId": "202612",
-      "fileName": "2612-3-6如是我聞261116一晚.docx",
-      "relativePath": "202612/2612-3-6如是我聞261116一晚.docx",
+      "fileName": "2612-3-6如是我聞261115日早.docx",
+      "relativePath": "202612/2612-3-6如是我聞261115日早.docx",
       "sourceId": "2612-3-6",
-      "stableSignature": "v3|0a85273b059d48eb74b9af5f0e267d5286c87bc17dd6cb12b419ac748b8d24ef|",
+      "stableSignature": "v3|16e3fd04b15ff5ef6b23fd61ad294dd42a70c408f30e63c7d77c8b881b16b6ff|",
+      "status": "new"
+    },
+    {
+      "issueId": "202612",
+      "fileName": "2612-3-7如是我聞261116一晚.docx",
+      "relativePath": "202612/2612-3-7如是我聞261116一晚.docx",
+      "sourceId": "2612-3-7",
+      "stableSignature": "v3|719eca2547a47cf9be7da44145522c8ff0abdb66800fbb9a53ee0338756e5a43|",
+      "status": "new"
+    },
+    {
+      "issueId": "202612",
+      "fileName": "2612-3-8如是我聞261126 四午督脈升溫與練氣化神.docx",
+      "relativePath": "202612/2612-3-8如是我聞261126 四午督脈升溫與練氣化神.docx",
+      "sourceId": "2612-3-8",
+      "stableSignature": "v3|5cec7d0b28fcf5886bfe6d0284602ba65ee6157f5c10a25749f07f3bf8bb3a61|",
+      "status": "new"
+    },
+    {
+      "issueId": "202612",
+      "fileName": "2612-5-1人間遊藝.docx",
+      "relativePath": "202612/2612-5-1人間遊藝.docx",
+      "sourceId": "2612-5-1",
+      "stableSignature": "v3|a9bb67336792cd6647211cefd717417df3db484c8683d483c27e362e3d2b2bae|",
+      "status": "new"
+    },
+    {
+      "issueId": "202612",
+      "fileName": "2612-5-2人間遊藝.docx",
+      "relativePath": "202612/2612-5-2人間遊藝.docx",
+      "sourceId": "2612-5-2",
+      "stableSignature": "v3|bfc50ed0180820ecb48f99456d0d770f37bbde421c57c73f812d6f749608f87e|",
+      "status": "new"
+    },
+    {
+      "issueId": "202612",
+      "fileName": "2612-5-3人間遊藝.docx",
+      "relativePath": "202612/2612-5-3人間遊藝.docx",
+      "sourceId": "2612-5-3",
+      "stableSignature": "v3|d58336203e692336257562af62a3b87a3602f928ff342a2153e5187666b35bba|",
       "status": "new"
     }
   ],
-  "totalChanged": 9,
-  "generatedAt": "2026-12-06T16:46:59.4608691Z",
+  "generatedAt": "2026-12-06T18:24:48.9437112Z",
   "cacheBaselineRebuilt": 0
 }
