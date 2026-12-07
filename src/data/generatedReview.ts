@@ -6680,96 +6680,96 @@ export const generatedReviewItems = [
     "id": "202611::2611-2-2"
   },
   {
+    "sourceId": "2612-2",
     "sourceSignature": "",
-    "author": "文稿修潤 / 楊清雲",
-    "status": "needs-review",
-    "messages": [
-      {
-        "message": "分類不在既有分類清單：溫故知新",
-        "severity": "warning",
-        "type": "unknown-category"
-      }
-    ],
-    "sourceModified": "",
-    "title": "氣功學是閱讀生命的真相",
-    "category": "溫故知新",
-    "image": "/assets/pixabay/pixabay-7302806.jpg?v=7302806",
+    "file": "2612-2",
+    "issueId": "202612",
     "excerpt": "何謂氣功？氣功就是去掌握原本無法直接控制的作用，看見看不見的東西。例如平時我們無法直接控制心跳，但練氣功就要看見這些無法控制的真相；身、心、靈所發生的一切，都要了了分明，清楚地活在當下。因為真…",
     "date": "2026.12.10",
-    "id": "202612::2612-2",
-    "file": "2612-2",
-    "slug": "202612-2612-2",
-    "issueId": "202612",
-    "sourceId": "2612-2"
-  },
-  {
-    "sourceSignature": "",
-    "author": "阿懋與屏 / 東學員",
-    "status": "needs-review",
+    "author": "文稿修潤 / 楊清雲",
     "messages": [
       {
-        "message": "分類不在既有分類清單：人間遊藝",
         "severity": "warning",
-        "type": "unknown-category"
+        "type": "unknown-category",
+        "message": "分類不在既有分類清單：溫故知新"
       }
     ],
+    "title": "氣功學是閱讀生命的真相",
     "sourceModified": "",
-    "title": "五感人間歲末在屏東",
-    "category": "人間遊藝",
-    "image": "/assets/pixabay/pixabay-7739243.jpg?v=7739243",
+    "status": "needs-review",
+    "image": "/assets/pixabay/pixabay-7302806.jpg?v=7302806",
+    "slug": "202612-2612-2",
+    "id": "202612::2612-2",
+    "category": "溫故知新"
+  },
+  {
+    "sourceId": "2612-5-1",
+    "sourceSignature": "",
+    "file": "2612-5-1",
+    "issueId": "202612",
     "excerpt": "接到由尊堡邀約在駁二漾藝術節—後院療癒市集展演，我毫不考慮欣然答應，第一個直覺是我喜歡和年輕人一起共事，可以激盪出不同的創意，產生突破框架的效果。我也知道這是老天爺送來的歲末禮物。",
     "date": "2026.12.10",
-    "id": "202612::2612-5-1",
-    "file": "2612-5-1",
-    "slug": "202612-2612-5-1",
-    "issueId": "202612",
-    "sourceId": "2612-5-1"
-  },
-  {
-    "sourceSignature": "",
-    "author": "倪暐婷",
-    "status": "needs-review",
+    "author": "阿懋與屏 / 東學員",
     "messages": [
       {
-        "message": "分類不在既有分類清單：人間遊藝",
         "severity": "warning",
-        "type": "unknown-category"
+        "type": "unknown-category",
+        "message": "分類不在既有分類清單：人間遊藝"
       }
     ],
+    "title": "五感人間歲末在高雄",
     "sourceModified": "",
-    "title": "在變動中清楚感知一切",
-    "category": "人間遊藝",
-    "image": "/assets/pixabay/pixabay-7777164.jpg?v=7777164",
+    "status": "needs-review",
+    "image": "/assets/pixabay/pixabay-7739243.jpg?v=7739243",
+    "slug": "202612-2612-5-1",
+    "id": "202612::2612-5-1",
+    "category": "人間遊藝"
+  },
+  {
+    "sourceId": "2612-5-2",
+    "sourceSignature": "",
+    "file": "2612-5-2",
+    "issueId": "202612",
     "excerpt": "因緣際會下，我們通過主辦單位 「後院」的徵選，有幸能參與除了台北，還有與高雄政府合作的駁二漾藝術節-後院療癒市集活動，活動有別於一般的市集，有藝術療癒、頌缽、手碟、芳香療癒、咖啡點心、按摩推拿…",
     "date": "2026.12.10",
-    "id": "202612::2612-5-2",
-    "file": "2612-5-2",
-    "slug": "202612-2612-5-2",
-    "issueId": "202612",
-    "sourceId": "2612-5-2"
-  },
-  {
-    "sourceSignature": "",
-    "author": "張尊堡",
-    "status": "needs-review",
+    "author": "倪暐婷",
     "messages": [
       {
-        "message": "分類不在既有分類清單：人間遊藝",
         "severity": "warning",
-        "type": "unknown-category"
+        "type": "unknown-category",
+        "message": "分類不在既有分類清單：人間遊藝"
       }
     ],
+    "title": "在變動中清楚感知一切",
     "sourceModified": "",
-    "title": "成為那盞燈、那個人",
-    "category": "人間遊藝",
-    "image": "/assets/pixabay/pixabay-7779007.jpg?v=7779007",
+    "status": "needs-review",
+    "image": "/assets/pixabay/pixabay-7777164.jpg?v=7777164",
+    "slug": "202612-2612-5-2",
+    "id": "202612::2612-5-2",
+    "category": "人間遊藝"
+  },
+  {
+    "sourceId": "2612-5-3",
+    "sourceSignature": "",
+    "file": "2612-5-3",
+    "issueId": "202612",
     "excerpt": "遙望18世紀工業革命的起點，人類的文明不停地在各種事物上猛點加速鍵，深信只要把外務交給機械，總有一天能夠放下手中的鋤頭與針線，擁有更多屬於自己的時間。兩百多年過去，我們早已不滿足於身外之物，轉…",
     "date": "2026.12.10",
-    "id": "202612::2612-5-3",
-    "file": "2612-5-3",
+    "author": "張尊堡",
+    "messages": [
+      {
+        "severity": "warning",
+        "type": "unknown-category",
+        "message": "分類不在既有分類清單：人間遊藝"
+      }
+    ],
+    "title": "成為那盞燈、那個人",
+    "sourceModified": "",
+    "status": "needs-review",
+    "image": "/assets/pixabay/pixabay-7779007.jpg?v=7779007",
     "slug": "202612-2612-5-3",
-    "issueId": "202612",
-    "sourceId": "2612-5-3"
+    "id": "202612::2612-5-3",
+    "category": "人間遊藝"
   },
   {
     "image": "/assets/articles/202107/202107-img-042.jpeg?v=44056",
