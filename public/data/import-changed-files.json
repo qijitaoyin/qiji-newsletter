@@ -1,5 +1,4 @@
 {
-  "generatedAt": "2026-12-07T02:06:32.9103765Z",
   "cacheBaselineRebuilt": 0,
   "totalChanged": 12,
   "changedFiles": [
@@ -64,7 +63,7 @@
       "fileName": "2612-3-7如是我聞261116一晚.docx",
       "relativePath": "202612/2612-3-7如是我聞261116一晚.docx",
       "sourceId": "2612-3-7",
-      "stableSignature": "v3|719eca2547a47cf9be7da44145522c8ff0abdb66800fbb9a53ee0338756e5a43|",
+      "stableSignature": "v3|8c5bc0e0eab173c18dea4eff6214d7223cdb09a6f464f822c8b7e1eff81016e5|",
       "status": "new"
     },
     {
@@ -99,5 +98,6 @@
       "stableSignature": "v3|d58336203e692336257562af62a3b87a3602f928ff342a2153e5187666b35bba|",
       "status": "new"
     }
-  ]
+  ],
+  "generatedAt": "2026-12-07T14:29:59.3512446Z"
 }
