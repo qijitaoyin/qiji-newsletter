@@ -1,6 +1,7 @@
 {
+  "cacheBaselineRebuilt": 0,
   "totalChanged": 14,
-  "generatedAt": "2026-12-08T13:06:55.0844205Z",
+  "generatedAt": "2026-12-08T13:17:04.9063491Z",
   "changedFiles": [
     {
       "issueId": "202612",
@@ -87,7 +88,7 @@
       "fileName": "2612-4體證道德經第80.docx",
       "relativePath": "202612/2612-4體證道德經第80.docx",
       "sourceId": "2612-4",
-      "stableSignature": "v3|6afe0727cb863e6aa6f1ecc0ac862af192b9a85c837947c84da23fb74992790d|",
+      "stableSignature": "v3|bb8453d99d98405e35fa24ed67a379ac4e7e5fa62205b652973ea429cfb3d172|",
       "status": "new"
     },
     {
@@ -114,6 +115,5 @@
       "stableSignature": "v3|d58336203e692336257562af62a3b87a3602f928ff342a2153e5187666b35bba|7e719d5528bfae4749bae43571e4c711e9038ec00f95a07d959804545e1d4f65",
       "status": "new"
     }
-  ],
-  "cacheBaselineRebuilt": 0
+  ]
 }
