@@ -1,6 +1,4 @@
 {
-  "cacheBaselineRebuilt": 0,
-  "totalChanged": 12,
   "changedFiles": [
     {
       "issueId": "202612",
@@ -23,7 +21,7 @@
       "fileName": "2612-3-2如是我聞261103二早.docx",
       "relativePath": "202612/2612-3-2如是我聞261103二早.docx",
       "sourceId": "2612-3-2",
-      "stableSignature": "v3|5e361c82518e3252577f239688c459522dca32c292684db986a3716c5e4dbae7|",
+      "stableSignature": "v3|67347fb20741e2c529865f0d07639993437348f3eca9c814cce5e09e9d44ccf4|",
       "status": "new"
     },
     {
@@ -79,7 +77,7 @@
       "fileName": "2612-5-1人間遊藝.docx",
       "relativePath": "202612/2612-5-1人間遊藝.docx",
       "sourceId": "2612-5-1",
-      "stableSignature": "v3|2714e0b2bb849f16386df021d2137e87cf310b14fc00c196ae67c20ea360a30d|",
+      "stableSignature": "v3|16052be0b4cc9c470fb6715039b780fb4f362cfc189963878d9df9dee58e87b0|fd61e92422a4b0b89b78e0bd044dca0cf6bf3db56eba2e126d115f4e49759875",
       "status": "new"
     },
     {
@@ -87,7 +85,7 @@
       "fileName": "2612-5-2人間遊藝.docx",
       "relativePath": "202612/2612-5-2人間遊藝.docx",
       "sourceId": "2612-5-2",
-      "stableSignature": "v3|bfc50ed0180820ecb48f99456d0d770f37bbde421c57c73f812d6f749608f87e|",
+      "stableSignature": "v3|beb3fef3a8746280d5f998a1054cb6a535b49bd1c5f2d2d2c8854cd31f3e652f|38bcdfe9b5777f77fb8adafd3147efae2ff12e761f406c755e80770df6cdf3ab",
       "status": "new"
     },
     {
@@ -95,9 +93,11 @@
       "fileName": "2612-5-3人間遊藝.docx",
       "relativePath": "202612/2612-5-3人間遊藝.docx",
       "sourceId": "2612-5-3",
-      "stableSignature": "v3|d58336203e692336257562af62a3b87a3602f928ff342a2153e5187666b35bba|",
+      "stableSignature": "v3|d58336203e692336257562af62a3b87a3602f928ff342a2153e5187666b35bba|7e719d5528bfae4749bae43571e4c711e9038ec00f95a07d959804545e1d4f65",
       "status": "new"
     }
   ],
-  "generatedAt": "2026-12-07T14:29:59.3512446Z"
+  "totalChanged": 12,
+  "generatedAt": "2026-12-08T12:58:53.7902616Z",
+  "cacheBaselineRebuilt": 0
 }
