@@ -1572,7 +1572,7 @@ body.is-review-frame:not(.is-review-mobile-frame) {
 }
 
 .article-cover img {
-  align-self: flex-end;
+  align-self: center;
   display: block;
   height: auto;
   max-height: min(42vh, 392px);
@@ -1930,7 +1930,8 @@ body.is-review-frame:not(.is-review-mobile-frame) {
   display: block;
   height: auto;
   margin: 0 auto;
-  max-height: 58vh;
+  max-height: min(70vh, 640px);
+  max-height: min(70svh, 640px);
   max-width: 100%;
   object-fit: contain;
   width: auto;
@@ -3870,10 +3871,6 @@ body.is-review-frame:not(.is-review-mobile-frame) {
 
   .article-jump-nav {
     display: none;
-  }
-
-  .article-cover img {
-    aspect-ratio: 1.55;
   }
 
   .review-task-board-head {

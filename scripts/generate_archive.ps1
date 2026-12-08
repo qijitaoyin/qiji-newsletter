@@ -27,7 +27,7 @@ $generatedReviewPath = Join-Path $Root "src\data\generatedReview.ts"
 $reviewApprovalsPath = Join-Path $Root "review-approvals.json"
 $publishStatePath = Join-Path $Root "src\data\publishState.json"
 $logoPath = "/assets/qiji-logo.png"
-$importCacheVersion = 17
+$importCacheVersion = 18
 $importCacheDir = Join-Path $Root ".cache"
 $importCachePath = Join-Path $importCacheDir "article-import-cache.json"
 $pixabayFallbackPath = Join-Path $Root "src\data\pixabayFallbackImages.json"
@@ -1405,13 +1405,6 @@ function Test-LegacyKnownAuthorLine {
   return $false
 }
 
-function Normalize-ArticleAuthor {
-  param([string]$Text)
-  if ([string]::IsNullOrWhiteSpace($Text)) { return "" }
-  $value = (($Text -replace "\s+", " ").Trim() -replace "\s*(、|，|,|／|/|｜|\||＆|&)\s*", " / ")
-  return (($value -replace "(?:\s*/\s*){2,}", " / ").Trim())
-}
-
 function Resolve-CategoryInfo {
   param([object]$CategoryInfo)
   $rawCategory = ([string]$CategoryInfo.Category).Trim()
@@ -1425,24 +1418,7 @@ function Resolve-CategoryInfo {
 
 function Convert-LegacyAuthorLine {
   param([string]$Text)
-  if ([string]::IsNullOrWhiteSpace($Text)) { return "" }
-  $value = Normalize-ArticleAuthor $Text
-  if ($value -match "^(文稿修潤|文稿彙整|文字彙整|文稿整理|撰文|作者|整理|編輯|口述|文|彙整)\s*/\s*\S+") {
-    return $value
-  }
-  if ($value -match "^[\u4e00-\u9fff](\s+[\u4e00-\u9fff]){1,4}$") {
-    return ($value -replace "\s+", "")
-  }
-  $nameMatches = [regex]::Matches($value, "[\u4e00-\u9fff]{2,4}") |
-    ForEach-Object { $_.Value } |
-    Where-Object { $_ -notin @("翻譯", "作者", "撰文", "整理", "編輯", "口述", "彙整", "文稿修潤", "文稿彙整", "文字彙整", "文稿整理") }
-  if ($value -match "Richard\s+Moh|Bob\s+Chang|Translated" -and $nameMatches.Count -gt 0) {
-    return (($nameMatches | Select-Object -Unique) -join " / ")
-  }
-  if ($value -match "^[\u4e00-\u9fff]{2,4}([、，,／/\s和與][\u4e00-\u9fff]{2,4}){1,4}$" -and $nameMatches.Count -gt 0) {
-    return (($nameMatches | Select-Object -Unique) -join " / ")
-  }
-  return $value
+  return $Text.Trim()
 }
 
 function Parse-LegacyHeader {
@@ -1506,7 +1482,7 @@ function Parse-LegacyHeader {
         $authorParts.Add((Convert-LegacyAuthorLine $Paragraphs[4]))
         $skip = 5
       }
-      $result.Author = (($authorParts | Where-Object { $_ } | Select-Object -Unique) -join " / ")
+      $result.Author = (($authorParts | Where-Object { $_ }) -join " ")
       $result.BodyParagraphs = $Paragraphs | Select-Object -Skip $skip
       return $result
     }
@@ -1520,7 +1496,7 @@ function Parse-LegacyHeader {
       } else {
         $result.BodyParagraphs = $Paragraphs | Select-Object -Skip 3
       }
-      $result.Author = (($authorParts | Where-Object { $_ } | Select-Object -Unique) -join " / ")
+      $result.Author = (($authorParts | Where-Object { $_ }) -join " ")
       return $result
     }
     if (
@@ -1557,7 +1533,7 @@ function Parse-LegacyHeader {
         $authorParts.Add((Convert-LegacyAuthorLine $Paragraphs[4]))
         $skip = 5
       }
-      $result.Author = (($authorParts | Where-Object { $_ } | Select-Object -Unique) -join " / ")
+      $result.Author = (($authorParts | Where-Object { $_ }) -join " ")
       $result.BodyParagraphs = $Paragraphs | Select-Object -Skip $skip
       return $result
     }
@@ -1588,7 +1564,7 @@ function Parse-LegacyHeader {
     } else {
       $result.BodyParagraphs = $Paragraphs | Select-Object -Skip 3
     }
-    $result.Author = (($authorParts | Where-Object { $_ } | Select-Object -Unique) -join " / ")
+    $result.Author = (($authorParts | Where-Object { $_ }) -join " ")
     return $result
   }
 
