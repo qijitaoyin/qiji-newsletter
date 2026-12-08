@@ -1,7 +1,5 @@
 {
-  "cacheBaselineRebuilt": 0,
-  "totalChanged": 14,
-  "generatedAt": "2026-12-08T13:17:04.9063491Z",
+  "generatedAt": "2026-12-08T13:19:52.4172052Z",
   "changedFiles": [
     {
       "issueId": "202612",
@@ -32,7 +30,7 @@
       "fileName": "2612-3-2如是我聞261103二早.docx",
       "relativePath": "202612/2612-3-2如是我聞261103二早.docx",
       "sourceId": "2612-3-2",
-      "stableSignature": "v3|67347fb20741e2c529865f0d07639993437348f3eca9c814cce5e09e9d44ccf4|",
+      "stableSignature": "v3|3d697f2b8b85a2fc6c01a2688000602d3ccea75beee47b7cabd6f8765445a086|",
       "status": "new"
     },
     {
@@ -115,5 +113,7 @@
       "stableSignature": "v3|d58336203e692336257562af62a3b87a3602f928ff342a2153e5187666b35bba|7e719d5528bfae4749bae43571e4c711e9038ec00f95a07d959804545e1d4f65",
       "status": "new"
     }
-  ]
+  ],
+  "totalChanged": 14,
+  "cacheBaselineRebuilt": 0
 }
