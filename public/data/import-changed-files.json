@@ -1,6 +1,15 @@
 {
-  "totalChanged": 12,
+  "totalChanged": 14,
+  "generatedAt": "2026-12-08T13:06:55.0844205Z",
   "changedFiles": [
+    {
+      "issueId": "202612",
+      "fileName": "2612-1編輯小語.docx",
+      "relativePath": "202612/2612-1編輯小語.docx",
+      "sourceId": "2612-1",
+      "stableSignature": "v3|c9202cafdc492581715c0afc8d5edbfb6943180238bf8ad52e1818eeaf095a91|",
+      "status": "new"
+    },
     {
       "issueId": "202612",
       "fileName": "2612-2閱讀生命真相140410四晚.docx",
@@ -75,6 +84,14 @@
     },
     {
       "issueId": "202612",
+      "fileName": "2612-4體證道德經第80.docx",
+      "relativePath": "202612/2612-4體證道德經第80.docx",
+      "sourceId": "2612-4",
+      "stableSignature": "v3|6afe0727cb863e6aa6f1ecc0ac862af192b9a85c837947c84da23fb74992790d|",
+      "status": "new"
+    },
+    {
+      "issueId": "202612",
       "fileName": "2612-5-1人間遊藝.docx",
       "relativePath": "202612/2612-5-1人間遊藝.docx",
       "sourceId": "2612-5-1",
@@ -98,6 +115,5 @@
       "status": "new"
     }
   ],
-  "cacheBaselineRebuilt": 0,
-  "generatedAt": "2026-12-08T13:02:06.6185650Z"
+  "cacheBaselineRebuilt": 0
 }

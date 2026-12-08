@@ -6680,195 +6680,195 @@ export const generatedReviewItems = [
     "id": "202611::2611-2-2"
   },
   {
-    "messages": [
-      {
-        "severity": "warning",
-        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-1-img-001.jpeg?v=349511",
-        "type": "content-warning"
-      },
-      {
-        "severity": "warning",
-        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-1-img-002.jpeg?v=420408",
-        "type": "content-warning"
-      },
-      {
-        "severity": "warning",
-        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-1-img-003.jpeg?v=533439",
-        "type": "content-warning"
-      },
-      {
-        "severity": "warning",
-        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-1-img-004.jpeg?v=628940",
-        "type": "content-warning"
-      }
-    ],
     "sourceSignature": "v3|16052be0b4cc9c470fb6715039b780fb4f362cfc189963878d9df9dee58e87b0|fd61e92422a4b0b89b78e0bd044dca0cf6bf3db56eba2e126d115f4e49759875",
-    "issueId": "202612",
     "slug": "202612-2612-5-1",
-    "id": "202612::/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-1人間遊藝.docx",
-    "status": "needs-review",
-    "title": "五感人間歲末在高雄",
-    "sourceModified": "2026-12-07T21:33:24.0390000Z",
+    "messages": [
+      {
+        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-1-img-001.jpeg?v=349511",
+        "severity": "warning",
+        "type": "content-warning"
+      },
+      {
+        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-1-img-002.jpeg?v=420408",
+        "severity": "warning",
+        "type": "content-warning"
+      },
+      {
+        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-1-img-003.jpeg?v=533439",
+        "severity": "warning",
+        "type": "content-warning"
+      },
+      {
+        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-1-img-004.jpeg?v=628940",
+        "severity": "warning",
+        "type": "content-warning"
+      }
+    ],
     "author": "阿懋與屏 / 東學員",
-    "image": "/assets/articles/202612/202612-2612-5-1-img-001.jpeg?v=349511",
-    "sourceId": "2612-5-1",
-    "excerpt": "接到由尊堡邀約在駁二漾藝術節—後院療癒市集展演，我毫不考慮欣然答應，第一個直覺是我喜歡和年輕人一起共事，可以激盪出不同的創意，產生突破框架的效果。我也知道這是老天爺送來的歲末禮物。",
     "date": "2026.12.10",
+    "excerpt": "接到由尊堡邀約在駁二漾藝術節—後院療癒市集展演，我毫不考慮欣然答應，第一個直覺是我喜歡和年輕人一起共事，可以激盪出不同的創意，產生突破框架的效果。我也知道這是老天爺送來的歲末禮物。",
+    "image": "/assets/articles/202612/202612-2612-5-1-img-001.jpeg?v=349511",
     "file": "/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-1人間遊藝.docx",
-    "category": "人間遊藝"
-  },
-  {
-    "messages": [
-      {
-        "severity": "warning",
-        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-2-img-001.jpeg?v=393199",
-        "type": "content-warning"
-      },
-      {
-        "severity": "warning",
-        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-2-img-002.png?v=4173549",
-        "type": "content-warning"
-      },
-      {
-        "severity": "warning",
-        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-2-img-003.png?v=1214834",
-        "type": "content-warning"
-      },
-      {
-        "severity": "warning",
-        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-2-img-004.jpeg?v=937858",
-        "type": "content-warning"
-      }
-    ],
-    "sourceSignature": "v3|beb3fef3a8746280d5f998a1054cb6a535b49bd1c5f2d2d2c8854cd31f3e652f|38bcdfe9b5777f77fb8adafd3147efae2ff12e761f406c755e80770df6cdf3ab",
-    "issueId": "202612",
-    "slug": "202612-2612-5-2",
-    "id": "202612::/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-2人間遊藝.docx",
-    "status": "needs-review",
-    "title": "在變動中清楚感知一切",
-    "sourceModified": "2026-12-08T12:57:30.7650000Z",
-    "author": "倪暐婷",
-    "image": "/assets/articles/202612/202612-2612-5-2-img-001.jpeg?v=393199",
-    "sourceId": "2612-5-2",
-    "excerpt": "因緣際會下，我們通過主辦單位 「後院」的徵選，有幸能參與除了台北，還有與高雄政府合作的駁二漾藝術節-後院療癒市集活動，活動有別於一般的市集，有藝術療癒、頌缽、手碟、芳香療癒、咖啡點心、按摩推拿…",
-    "date": "2026.12.10",
-    "file": "/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-2人間遊藝.docx",
-    "category": "人間遊藝"
-  },
-  {
-    "messages": [
-      {
-        "severity": "warning",
-        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-3-img-001.jpeg?v=459549",
-        "type": "content-warning"
-      }
-    ],
-    "sourceSignature": "v3|d58336203e692336257562af62a3b87a3602f928ff342a2153e5187666b35bba|7e719d5528bfae4749bae43571e4c711e9038ec00f95a07d959804545e1d4f65",
-    "issueId": "202612",
-    "slug": "202612-2612-5-3",
-    "id": "202612::/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-3人間遊藝.docx",
-    "status": "needs-review",
-    "title": "成為那盞燈、那個人",
-    "sourceModified": "2026-12-07T21:51:49.2180000Z",
-    "author": "張尊堡",
-    "image": "/assets/articles/202612/202612-2612-5-3-img-001.jpeg?v=459549",
-    "sourceId": "2612-5-3",
-    "excerpt": "遙望18世紀工業革命的起點，人類的文明不停地在各種事物上猛點加速鍵，深信只要把外務交給機械，總有一天能夠放下手中的鋤頭與針線，擁有更多屬於自己的時間。兩百多年過去，我們早已不滿足於身外之物，轉…",
-    "date": "2026.12.10",
-    "file": "/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-3人間遊藝.docx",
-    "category": "人間遊藝"
-  },
-  {
-    "messages": [
-      {
-        "severity": "warning",
-        "message": "分類不在既有分類清單：溫故知新",
-        "type": "unknown-category"
-      }
-    ],
-    "sourceSignature": "",
-    "issueId": "202612",
-    "slug": "202612-2612-2",
-    "id": "202612::2612-2",
-    "status": "needs-review",
-    "title": "氣功學是閱讀生命的真相",
-    "sourceModified": "",
-    "author": "文稿修潤 / 楊清雲",
-    "image": "/assets/pixabay/pixabay-7302806.jpg?v=7302806",
-    "sourceId": "2612-2",
-    "excerpt": "何謂氣功？氣功就是去掌握原本無法直接控制的作用，看見看不見的東西。例如平時我們無法直接控制心跳，但練氣功就要看見這些無法控制的真相；身、心、靈所發生的一切，都要了了分明，清楚地活在當下。因為真…",
-    "date": "2026.12.10",
-    "file": "2612-2",
-    "category": "溫故知新"
-  },
-  {
-    "messages": [
-      {
-        "severity": "warning",
-        "message": "分類不在既有分類清單：人間遊藝",
-        "type": "unknown-category"
-      }
-    ],
-    "sourceSignature": "",
-    "issueId": "202612",
-    "slug": "202612-2612-5-1",
-    "id": "202612::2612-5-1",
-    "status": "needs-review",
-    "title": "五感人間歲末在高雄",
-    "sourceModified": "",
-    "author": "阿懋與屏 / 東學員",
-    "image": "/assets/articles/202612/202612-2612-5-1-img-001.jpeg?v=349511",
     "sourceId": "2612-5-1",
-    "excerpt": "接到由尊堡邀約在駁二漾藝術節—後院療癒市集展演，我毫不考慮欣然答應，第一個直覺是我喜歡和年輕人一起共事，可以激盪出不同的創意，產生突破框架的效果。我也知道這是老天爺送來的歲末禮物。",
-    "date": "2026.12.10",
-    "file": "2612-5-1",
-    "category": "人間遊藝"
+    "id": "202612::/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-1人間遊藝.docx",
+    "sourceModified": "2026-12-07T21:33:24.0390000Z",
+    "category": "人間遊藝",
+    "issueId": "202612",
+    "title": "五感人間歲末在高雄",
+    "status": "needs-review"
   },
   {
-    "messages": [
-      {
-        "severity": "warning",
-        "message": "分類不在既有分類清單：人間遊藝",
-        "type": "unknown-category"
-      }
-    ],
-    "sourceSignature": "",
-    "issueId": "202612",
+    "sourceSignature": "v3|beb3fef3a8746280d5f998a1054cb6a535b49bd1c5f2d2d2c8854cd31f3e652f|38bcdfe9b5777f77fb8adafd3147efae2ff12e761f406c755e80770df6cdf3ab",
     "slug": "202612-2612-5-2",
-    "id": "202612::2612-5-2",
-    "status": "needs-review",
-    "title": "在變動中清楚感知一切",
-    "sourceModified": "",
-    "author": "倪暐婷",
-    "image": "/assets/articles/202612/202612-2612-5-2-img-001.jpeg?v=393199",
-    "sourceId": "2612-5-2",
-    "excerpt": "因緣際會下，我們通過主辦單位 「後院」的徵選，有幸能參與除了台北，還有與高雄政府合作的駁二漾藝術節-後院療癒市集活動，活動有別於一般的市集，有藝術療癒、頌缽、手碟、芳香療癒、咖啡點心、按摩推拿…",
-    "date": "2026.12.10",
-    "file": "2612-5-2",
-    "category": "人間遊藝"
-  },
-  {
     "messages": [
       {
+        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-2-img-001.jpeg?v=393199",
         "severity": "warning",
-        "message": "分類不在既有分類清單：人間遊藝",
+        "type": "content-warning"
+      },
+      {
+        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-2-img-002.png?v=4173549",
+        "severity": "warning",
+        "type": "content-warning"
+      },
+      {
+        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-2-img-003.png?v=1214834",
+        "severity": "warning",
+        "type": "content-warning"
+      },
+      {
+        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-2-img-004.jpeg?v=937858",
+        "severity": "warning",
+        "type": "content-warning"
+      }
+    ],
+    "author": "倪暐婷",
+    "date": "2026.12.10",
+    "excerpt": "因緣際會下，我們通過主辦單位 「後院」的徵選，有幸能參與除了台北，還有與高雄政府合作的駁二漾藝術節-後院療癒市集活動，活動有別於一般的市集，有藝術療癒、頌缽、手碟、芳香療癒、咖啡點心、按摩推拿…",
+    "image": "/assets/articles/202612/202612-2612-5-2-img-001.jpeg?v=393199",
+    "file": "/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-2人間遊藝.docx",
+    "sourceId": "2612-5-2",
+    "id": "202612::/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-2人間遊藝.docx",
+    "sourceModified": "2026-12-08T12:57:30.7650000Z",
+    "category": "人間遊藝",
+    "issueId": "202612",
+    "title": "在變動中清楚感知一切",
+    "status": "needs-review"
+  },
+  {
+    "sourceSignature": "v3|d58336203e692336257562af62a3b87a3602f928ff342a2153e5187666b35bba|7e719d5528bfae4749bae43571e4c711e9038ec00f95a07d959804545e1d4f65",
+    "slug": "202612-2612-5-3",
+    "messages": [
+      {
+        "message": "圖片無標題：/assets/articles/202612/202612-2612-5-3-img-001.jpeg?v=459549",
+        "severity": "warning",
+        "type": "content-warning"
+      }
+    ],
+    "author": "張尊堡",
+    "date": "2026.12.10",
+    "excerpt": "遙望18世紀工業革命的起點，人類的文明不停地在各種事物上猛點加速鍵，深信只要把外務交給機械，總有一天能夠放下手中的鋤頭與針線，擁有更多屬於自己的時間。兩百多年過去，我們早已不滿足於身外之物，轉…",
+    "image": "/assets/articles/202612/202612-2612-5-3-img-001.jpeg?v=459549",
+    "file": "/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-3人間遊藝.docx",
+    "sourceId": "2612-5-3",
+    "id": "202612::/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202612/2612-5-3人間遊藝.docx",
+    "sourceModified": "2026-12-07T21:51:49.2180000Z",
+    "category": "人間遊藝",
+    "issueId": "202612",
+    "title": "成為那盞燈、那個人",
+    "status": "needs-review"
+  },
+  {
+    "sourceSignature": "",
+    "slug": "202612-2612-2",
+    "messages": [
+      {
+        "message": "分類不在既有分類清單：溫故知新",
+        "severity": "warning",
         "type": "unknown-category"
       }
     ],
-    "sourceSignature": "",
-    "issueId": "202612",
-    "slug": "202612-2612-5-3",
-    "id": "202612::2612-5-3",
-    "status": "needs-review",
-    "title": "成為那盞燈、那個人",
-    "sourceModified": "",
-    "author": "張尊堡",
-    "image": "/assets/articles/202612/202612-2612-5-3-img-001.jpeg?v=459549",
-    "sourceId": "2612-5-3",
-    "excerpt": "遙望18世紀工業革命的起點，人類的文明不停地在各種事物上猛點加速鍵，深信只要把外務交給機械，總有一天能夠放下手中的鋤頭與針線，擁有更多屬於自己的時間。兩百多年過去，我們早已不滿足於身外之物，轉…",
+    "author": "文稿修潤 / 楊清雲",
     "date": "2026.12.10",
+    "excerpt": "何謂氣功？氣功就是去掌握原本無法直接控制的作用，看見看不見的東西。例如平時我們無法直接控制心跳，但練氣功就要看見這些無法控制的真相；身、心、靈所發生的一切，都要了了分明，清楚地活在當下。因為真…",
+    "image": "/assets/pixabay/pixabay-7302806.jpg?v=7302806",
+    "file": "2612-2",
+    "sourceId": "2612-2",
+    "id": "202612::2612-2",
+    "sourceModified": "",
+    "category": "溫故知新",
+    "issueId": "202612",
+    "title": "氣功學是閱讀生命的真相",
+    "status": "needs-review"
+  },
+  {
+    "sourceSignature": "",
+    "slug": "202612-2612-5-1",
+    "messages": [
+      {
+        "message": "分類不在既有分類清單：人間遊藝",
+        "severity": "warning",
+        "type": "unknown-category"
+      }
+    ],
+    "author": "阿懋與屏 / 東學員",
+    "date": "2026.12.10",
+    "excerpt": "接到由尊堡邀約在駁二漾藝術節—後院療癒市集展演，我毫不考慮欣然答應，第一個直覺是我喜歡和年輕人一起共事，可以激盪出不同的創意，產生突破框架的效果。我也知道這是老天爺送來的歲末禮物。",
+    "image": "/assets/articles/202612/202612-2612-5-1-img-001.jpeg?v=349511",
+    "file": "2612-5-1",
+    "sourceId": "2612-5-1",
+    "id": "202612::2612-5-1",
+    "sourceModified": "",
+    "category": "人間遊藝",
+    "issueId": "202612",
+    "title": "五感人間歲末在高雄",
+    "status": "needs-review"
+  },
+  {
+    "sourceSignature": "",
+    "slug": "202612-2612-5-2",
+    "messages": [
+      {
+        "message": "分類不在既有分類清單：人間遊藝",
+        "severity": "warning",
+        "type": "unknown-category"
+      }
+    ],
+    "author": "倪暐婷",
+    "date": "2026.12.10",
+    "excerpt": "因緣際會下，我們通過主辦單位 「後院」的徵選，有幸能參與除了台北，還有與高雄政府合作的駁二漾藝術節-後院療癒市集活動，活動有別於一般的市集，有藝術療癒、頌缽、手碟、芳香療癒、咖啡點心、按摩推拿…",
+    "image": "/assets/articles/202612/202612-2612-5-2-img-001.jpeg?v=393199",
+    "file": "2612-5-2",
+    "sourceId": "2612-5-2",
+    "id": "202612::2612-5-2",
+    "sourceModified": "",
+    "category": "人間遊藝",
+    "issueId": "202612",
+    "title": "在變動中清楚感知一切",
+    "status": "needs-review"
+  },
+  {
+    "sourceSignature": "",
+    "slug": "202612-2612-5-3",
+    "messages": [
+      {
+        "message": "分類不在既有分類清單：人間遊藝",
+        "severity": "warning",
+        "type": "unknown-category"
+      }
+    ],
+    "author": "張尊堡",
+    "date": "2026.12.10",
+    "excerpt": "遙望18世紀工業革命的起點，人類的文明不停地在各種事物上猛點加速鍵，深信只要把外務交給機械，總有一天能夠放下手中的鋤頭與針線，擁有更多屬於自己的時間。兩百多年過去，我們早已不滿足於身外之物，轉…",
+    "image": "/assets/articles/202612/202612-2612-5-3-img-001.jpeg?v=459549",
     "file": "2612-5-3",
-    "category": "人間遊藝"
+    "sourceId": "2612-5-3",
+    "id": "202612::2612-5-3",
+    "sourceModified": "",
+    "category": "人間遊藝",
+    "issueId": "202612",
+    "title": "成為那盞燈、那個人",
+    "status": "needs-review"
   },
   {
     "image": "/assets/articles/202107/202107-img-042.jpeg?v=44056",
