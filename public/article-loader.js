@@ -268,6 +268,13 @@
       const mergedBlocks = [];
       blocks.forEach((block) => {
         const previous = mergedBlocks[mergedBlocks.length - 1];
+        if (previous?.type === "image" && !previous.caption?.trim() && block.type === "paragraph") {
+          const caption = block.text?.trim().match(/^(?:圖片標題|圖說)[：:]\s*(\S.*)$/u);
+          if (caption) {
+            previous.caption = caption[1];
+            return;
+          }
+        }
         if (block.type === "quote" && previous?.type === "quote") {
           previous.text = [previous.text, block.text].filter(Boolean).join("\n\n");
           return;
