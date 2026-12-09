@@ -27,7 +27,7 @@ $generatedReviewPath = Join-Path $Root "src\data\generatedReview.ts"
 $reviewApprovalsPath = Join-Path $Root "review-approvals.json"
 $publishStatePath = Join-Path $Root "src\data\publishState.json"
 $logoPath = "/assets/qiji-logo.png"
-$importCacheVersion = 18
+$importCacheVersion = 19
 $importCacheDir = Join-Path $Root ".cache"
 $importCachePath = Join-Path $importCacheDir "article-import-cache.json"
 $pixabayFallbackPath = Join-Path $Root "src\data\pixabayFallbackImages.json"
@@ -1893,7 +1893,7 @@ function Resolve-ImageCaptions {
       $lastImage = $block
       continue
     }
-    if ($block.type -eq "paragraph" -and $block.text -match "^圖片標題[：:]\s*(.+?)\s*$") {
+    if ($block.type -eq "paragraph" -and $block.text -match "^(?:圖片標題|圖說)[：:]\s*(\S.*?)\s*$") {
       if ($lastImage) {
         $lastImage.caption = $Matches[1].Trim()
       } else {
@@ -1901,7 +1901,7 @@ function Resolve-ImageCaptions {
       }
       continue
     }
-    if ($block.type -eq "paragraph" -and $block.text -match "^圖片標題[：:]\s*$") {
+    if ($block.type -eq "paragraph" -and $block.text -match "^(?:圖片標題|圖說)[：:]\s*$") {
       if (-not $lastImage) {
         $resolved.Add(@{ type = "error"; text = "無法辨識此空白圖片標題所對應的圖片。" })
       }
@@ -2567,7 +2567,7 @@ foreach ($issueDir in $issueDirs) {
       $paragraphKey = Normalize-ArticleText $paragraphText
       $paragraphAuthorKey = Normalize-ArticleText (Convert-LegacyAuthorLine $paragraphText)
       $paragraphText -notmatch "^圖片來源" -and
-        $paragraphText -notmatch "^圖片標題[：:]" -and
+        $paragraphText -notmatch "^(?:圖片標題|圖說)[：:]" -and
         -not (Test-TemplateControlLine $paragraphText) -and
         $paragraphText -notmatch "^\d{4}[./-]\d{1,2}[./-]\d{1,2}$" -and
         $paragraphKey -ne $titleKey -and

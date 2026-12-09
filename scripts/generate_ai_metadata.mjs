@@ -195,6 +195,17 @@ const articleMatchesChangedFile = (article, file) => {
   return Boolean(sourceId && stem.startsWith(sourceId));
 };
 
+const completeSummary = (value) => {
+  const summary = String(value || "").trim();
+  if (Array.from(summary).length > 150) {
+    throw new Error("AI 摘要超過 150 字，需重新濃縮");
+  }
+  if (!/[。！？!?][」』）”"]*$/u.test(summary)) {
+    throw new Error("AI 摘要缺少完整句尾");
+  }
+  return summary;
+};
+
 const parseAiJson = (text) => {
   const trimmed = text.trim().replace(/^```json\s*/i, "").replace(/```$/i, "").trim();
   const first = trimmed.indexOf("{");
@@ -331,12 +342,12 @@ const writeSidecarMetadataForArticle = (article, item) => {
 const buildPrompt = (article) => [
   "你是氣機導引電子報的繁體中文編輯助理，請根據文章內容產生網站用 AI metadata。",
   "只回傳 JSON，不要 Markdown，不要解釋。",
-  'JSON schema: {"quote":"50字以內的重點金句","tags":["2到5個中文主題標籤"],"summary":"80字以內短摘要","themes":["3到6個文章核心主題"]}',
+  'JSON schema: {"quote":"50字以內的重點金句","tags":["2到5個中文主題標籤"],"summary":"150字以內短摘要","themes":["3到6個文章核心主題"]}',
   "",
   "規則：",
   "1. quote 必須是 50 個中文字以內，適合放在首頁或文章摘要的重點金句。",
   "2. quote 可以精煉原文意思，但不可編造文章沒有的主張。",
-  "3. summary 必須是 80 個中文字以內，說明本文重點，不要加入作者、日期或期數。",
+  "3. summary 不可超過 150 字，用完整句子說明本文重點並以句號結尾。太長就重新濃縮，不要截斷句子，也不要加入作者、日期或期數。",
   "4. tags 使用簡短中文詞，最多 5 個，不要放作者、日期、期數或文章分類本身。",
   "5. themes 可比 tags 稍具體，用來判斷相似文章。",
   "6. 若文章內容不足以判斷，quote/summary 請留空字串，tags/themes 請留空陣列。",
@@ -354,11 +365,11 @@ const requestMetadata = async (article) => {
   const prompt = [
     "You are helping a Traditional Chinese newsletter website generate review-only metadata.",
     "Return exactly one valid JSON object. Do not include Markdown, explanations, or code fences.",
-    'JSON schema: {"quote":"a highlighted sentence under 50 Chinese characters","tags":["0 to 5 labels selected from the allowed tag list"],"summary":"a concise Traditional Chinese summary under 80 Chinese characters","themes":["3 to 6 short Traditional Chinese core themes"]}',
+    'JSON schema: {"quote":"a highlighted sentence under 50 Chinese characters","tags":["0 to 5 labels selected from the allowed tag list"],"summary":"a concise Traditional Chinese summary under 150 Chinese characters","themes":["3 to 6 short Traditional Chinese core themes"]}',
     "",
     "Rules:",
     "1. quote must be copied or lightly compressed from the article and stay under 50 Chinese characters.",
-    "2. summary must be under 80 Chinese characters and describe the article, not the website.",
+    "2. Write complete sentences about the article, using at most 150 characters and ending with a full stop. If necessary, rewrite more concisely; never truncate a sentence.",
     "3. tags must only use exact labels from the allowed keyword tag list. Do not invent new tags.",
     "4. Do not use the website, organization, method, author, teacher, date, issue, or article category as a tag.",
     "5. themes can be broader than tags, but still concise.",
@@ -428,7 +439,7 @@ const requestMetadata = async (article) => {
     return {
       quote: String(parsed.quote || "").trim().slice(0, 50),
       tags: normalizeAllowedTags(parsed.tags, 5),
-      summary: String(parsed.summary || "").trim().slice(0, 80),
+      summary: completeSummary(parsed.summary),
       themes: normalizeStringArray(parsed.themes, 6)
     };
   }
@@ -472,7 +483,7 @@ const requestMetadata = async (article) => {
   return {
     quote: String(parsed.quote || "").trim().slice(0, 50),
     tags: normalizeAllowedTags(parsed.tags, 5),
-    summary: String(parsed.summary || "").trim().slice(0, 80),
+    summary: completeSummary(parsed.summary),
     themes: normalizeStringArray(parsed.themes, 6)
   };
 };
