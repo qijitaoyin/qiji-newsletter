@@ -1,6 +1,4 @@
 {
-  "totalChanged": 14,
-  "cacheBaselineRebuilt": 0,
   "changedFiles": [
     {
       "issueId": "202612",
@@ -115,5 +113,7 @@
       "status": "new"
     }
   ],
-  "generatedAt": "2026-12-09T18:38:48.3985005Z"
+  "generatedAt": "2026-12-09T18:59:46.4156864Z",
+  "totalChanged": 14,
+  "cacheBaselineRebuilt": 0
 }
