@@ -1,5 +1,4 @@
 {
-  "totalChanged": 14,
   "cacheBaselineRebuilt": 0,
   "changedFiles": [
     {
@@ -103,7 +102,7 @@
       "fileName": "2612-5-2人間遊藝.docx",
       "relativePath": "202612/2612-5-2人間遊藝.docx",
       "sourceId": "2612-5-2",
-      "stableSignature": "v3|3eb7765ed364606dba18fab75e21669c4dd5f2688bb9b7fb0b4f6252aaee7063|fd7e170578b5e5092064a578340bd2c474f22044a12109ff8baf432796b5d61c",
+      "stableSignature": "v3|e5cefcd563c409db09a924a544805068dcd79924c13859f18e8cd4e2b19275fd|fd7e170578b5e5092064a578340bd2c474f22044a12109ff8baf432796b5d61c",
       "status": "new"
     },
     {
@@ -115,5 +114,6 @@
       "status": "new"
     }
   ],
-  "generatedAt": "2026-12-08T16:52:58.1403472Z"
+  "generatedAt": "2026-12-09T02:46:02.6493704Z",
+  "totalChanged": 14
 }
