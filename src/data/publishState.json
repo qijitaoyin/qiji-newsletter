@@ -1,7 +1,7 @@
 {
   "publicLatestIssueId": "202612",
   "reviewIssueId": "202612",
-  "publishedAt": "2026-12-09T18:59:51.3283046Z",
+  "publishedAt": "2026-12-09T19:05:01.4242731Z",
   "publishedIssues": {
     "202608": {
       "issueId": "202608",
@@ -6506,6 +6506,209 @@
           "slug": "202610-2610-3-6",
           "title": "無極修煉的內在進階過程",
           "file": "/home/runner/work/qiji-newsletter/qiji-newsletter/各期電子報/202610/2610-3-6如是我聞20260920日早.docx"
+        }
+      }
+    },
+    "202612": {
+      "issueId": "202612",
+      "publishedAt": "12/09/2026 18:59:51",
+      "baselineRepairedAt": "2026-12-09T19:04:54.3158381Z",
+      "articles": {
+        "2612-1::dbb9d7c4a75d5ae6": {
+          "sourceId": "2612-1",
+          "pathHash": "dbb9d7c4a75d5ae6",
+          "signature": "v3|c9202cafdc492581715c0afc8d5edbfb6943180238bf8ad52e1818eeaf095a91|",
+          "slug": "202612-2612-1",
+          "baselineRepairedAt": "2026-12-09T19:04:54.3259198Z"
+        },
+        "2612-2::82e8ba22155e4125": {
+          "sourceId": "2612-2",
+          "pathHash": "82e8ba22155e4125",
+          "signature": "v3|f1ed080f78449bda7276ec891ff4fbb4b3602fc9b7609406c4787958d828d292|",
+          "slug": "202612-2612-2",
+          "baselineRepairedAt": "2026-12-09T19:04:54.3855403Z"
+        },
+        "2612-3-1::c500362b7854481c": {
+          "sourceId": "2612-3-1",
+          "pathHash": "c500362b7854481c",
+          "signature": "v3|aa00782e9c5b05c8ad121c0bd94b8c4fa73560b52f4b936ad9fc72b504d8c2f4|",
+          "slug": "202612-2612-3-1",
+          "baselineRepairedAt": "2026-12-09T19:04:54.5430298Z"
+        },
+        "2612-3-2::cc4339f2cb4edb98": {
+          "sourceId": "2612-3-2",
+          "pathHash": "cc4339f2cb4edb98",
+          "signature": "v3|3d697f2b8b85a2fc6c01a2688000602d3ccea75beee47b7cabd6f8765445a086|",
+          "slug": "202612-2612-3-2",
+          "baselineRepairedAt": "2026-12-09T19:04:54.6050746Z"
+        },
+        "2612-3-3::f0da540fb19efdd8": {
+          "sourceId": "2612-3-3",
+          "pathHash": "f0da540fb19efdd8",
+          "signature": "v3|3bef315c3ab3af43d050c9ab14007ac8f4c7225460d96bee325c850dd02740d7|",
+          "slug": "202612-2612-3-3",
+          "baselineRepairedAt": "2026-12-09T19:04:54.7482302Z"
+        },
+        "2612-3-4::92471c5c5b1cccff": {
+          "sourceId": "2612-3-4",
+          "pathHash": "92471c5c5b1cccff",
+          "signature": "v3|5254c151d1620142ccb611a401c19a28dd71e066966a0a292bc2fb84b54ce518|",
+          "slug": "202612-2612-3-4",
+          "baselineRepairedAt": "2026-12-09T19:04:54.9026346Z"
+        },
+        "2612-3-5::8cf8e9dbe78d723d": {
+          "sourceId": "2612-3-5",
+          "pathHash": "8cf8e9dbe78d723d",
+          "signature": "v3|f8deb78e0da3942f9889f0a7a2654c93809a7f35170267b92dd4322d01159d24|",
+          "slug": "202612-2612-3-5",
+          "baselineRepairedAt": "2026-12-09T19:04:55.0252401Z"
+        },
+        "2612-3-6::bb6633e4345ab411": {
+          "sourceId": "2612-3-6",
+          "pathHash": "bb6633e4345ab411",
+          "signature": "v3|ee33c989ba59e7d8bd811f0cec8fc6f8d171c67a1ded2dfff1b7ac256f2f63ce|",
+          "slug": "202612-2612-3-6",
+          "baselineRepairedAt": "2026-12-09T19:04:55.1682662Z"
+        },
+        "2612-3-7::80c095de06b8d891": {
+          "sourceId": "2612-3-7",
+          "pathHash": "80c095de06b8d891",
+          "signature": "v3|8c5bc0e0eab173c18dea4eff6214d7223cdb09a6f464f822c8b7e1eff81016e5|",
+          "slug": "202612-2612-3-7",
+          "baselineRepairedAt": "2026-12-09T19:04:55.3909994Z"
+        },
+        "2612-3-8::d1329a7b6095cf08": {
+          "sourceId": "2612-3-8",
+          "pathHash": "d1329a7b6095cf08",
+          "signature": "v3|5cec7d0b28fcf5886bfe6d0284602ba65ee6157f5c10a25749f07f3bf8bb3a61|",
+          "slug": "202612-2612-3-8",
+          "baselineRepairedAt": "2026-12-09T19:04:55.4586877Z"
+        },
+        "2612-4::ffaed6a842d39902": {
+          "sourceId": "2612-4",
+          "pathHash": "ffaed6a842d39902",
+          "signature": "v3|bb8453d99d98405e35fa24ed67a379ac4e7e5fa62205b652973ea429cfb3d172|",
+          "slug": "202612-2612-4",
+          "baselineRepairedAt": "2026-12-09T19:04:55.5229253Z"
+        },
+        "2612-5-1::278227159986d4c2": {
+          "sourceId": "2612-5-1",
+          "pathHash": "278227159986d4c2",
+          "signature": "v3|16052be0b4cc9c470fb6715039b780fb4f362cfc189963878d9df9dee58e87b0|fd61e92422a4b0b89b78e0bd044dca0cf6bf3db56eba2e126d115f4e49759875",
+          "slug": "202612-2612-5-1",
+          "baselineRepairedAt": "2026-12-09T19:04:55.5802572Z"
+        },
+        "2612-5-2::4289ccf964335185": {
+          "sourceId": "2612-5-2",
+          "pathHash": "4289ccf964335185",
+          "signature": "v3|fa00d4677e1cbb6474163144525b5750275d7948bd634ab0912340b9552a0bd1|fd7e170578b5e5092064a578340bd2c474f22044a12109ff8baf432796b5d61c",
+          "slug": "202612-2612-5-2",
+          "baselineRepairedAt": "2026-12-09T19:04:55.6322881Z"
+        },
+        "2612-5-3::5d1d795324f31bdf": {
+          "sourceId": "2612-5-3",
+          "pathHash": "5d1d795324f31bdf",
+          "signature": "v3|d58336203e692336257562af62a3b87a3602f928ff342a2153e5187666b35bba|7e719d5528bfae4749bae43571e4c711e9038ec00f95a07d959804545e1d4f65",
+          "slug": "202612-2612-5-3",
+          "baselineRepairedAt": "2026-12-09T19:04:55.6600093Z"
+        },
+        "2612-1": {
+          "sourceId": "2612-1",
+          "pathHash": "",
+          "signature": "v3|c9202cafdc492581715c0afc8d5edbfb6943180238bf8ad52e1818eeaf095a91|",
+          "slug": "202612-2612-1",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7606342Z"
+        },
+        "2612-2": {
+          "sourceId": "2612-2",
+          "pathHash": "",
+          "signature": "v3|f1ed080f78449bda7276ec891ff4fbb4b3602fc9b7609406c4787958d828d292|",
+          "slug": "202612-2612-2",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7622455Z"
+        },
+        "2612-3-1": {
+          "sourceId": "2612-3-1",
+          "pathHash": "",
+          "signature": "v3|aa00782e9c5b05c8ad121c0bd94b8c4fa73560b52f4b936ad9fc72b504d8c2f4|",
+          "slug": "202612-2612-3-1",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7637594Z"
+        },
+        "2612-3-2": {
+          "sourceId": "2612-3-2",
+          "pathHash": "",
+          "signature": "v3|3d697f2b8b85a2fc6c01a2688000602d3ccea75beee47b7cabd6f8765445a086|",
+          "slug": "202612-2612-3-2",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7652305Z"
+        },
+        "2612-3-3": {
+          "sourceId": "2612-3-3",
+          "pathHash": "",
+          "signature": "v3|3bef315c3ab3af43d050c9ab14007ac8f4c7225460d96bee325c850dd02740d7|",
+          "slug": "202612-2612-3-3",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7666758Z"
+        },
+        "2612-3-4": {
+          "sourceId": "2612-3-4",
+          "pathHash": "",
+          "signature": "v3|5254c151d1620142ccb611a401c19a28dd71e066966a0a292bc2fb84b54ce518|",
+          "slug": "202612-2612-3-4",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7681279Z"
+        },
+        "2612-3-5": {
+          "sourceId": "2612-3-5",
+          "pathHash": "",
+          "signature": "v3|f8deb78e0da3942f9889f0a7a2654c93809a7f35170267b92dd4322d01159d24|",
+          "slug": "202612-2612-3-5",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7697145Z"
+        },
+        "2612-3-6": {
+          "sourceId": "2612-3-6",
+          "pathHash": "",
+          "signature": "v3|ee33c989ba59e7d8bd811f0cec8fc6f8d171c67a1ded2dfff1b7ac256f2f63ce|",
+          "slug": "202612-2612-3-6",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7758061Z"
+        },
+        "2612-3-7": {
+          "sourceId": "2612-3-7",
+          "pathHash": "",
+          "signature": "v3|8c5bc0e0eab173c18dea4eff6214d7223cdb09a6f464f822c8b7e1eff81016e5|",
+          "slug": "202612-2612-3-7",
+          "baselineRepairedAt": "2026-12-09T19:04:55.777471Z"
+        },
+        "2612-3-8": {
+          "sourceId": "2612-3-8",
+          "pathHash": "",
+          "signature": "v3|5cec7d0b28fcf5886bfe6d0284602ba65ee6157f5c10a25749f07f3bf8bb3a61|",
+          "slug": "202612-2612-3-8",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7789583Z"
+        },
+        "2612-4": {
+          "sourceId": "2612-4",
+          "pathHash": "",
+          "signature": "v3|bb8453d99d98405e35fa24ed67a379ac4e7e5fa62205b652973ea429cfb3d172|",
+          "slug": "202612-2612-4",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7805175Z"
+        },
+        "2612-5-1": {
+          "sourceId": "2612-5-1",
+          "pathHash": "",
+          "signature": "v3|16052be0b4cc9c470fb6715039b780fb4f362cfc189963878d9df9dee58e87b0|fd61e92422a4b0b89b78e0bd044dca0cf6bf3db56eba2e126d115f4e49759875",
+          "slug": "202612-2612-5-1",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7819761Z"
+        },
+        "2612-5-2": {
+          "sourceId": "2612-5-2",
+          "pathHash": "",
+          "signature": "v3|fa00d4677e1cbb6474163144525b5750275d7948bd634ab0912340b9552a0bd1|fd7e170578b5e5092064a578340bd2c474f22044a12109ff8baf432796b5d61c",
+          "slug": "202612-2612-5-2",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7833872Z"
+        },
+        "2612-5-3": {
+          "sourceId": "2612-5-3",
+          "pathHash": "",
+          "signature": "v3|d58336203e692336257562af62a3b87a3602f928ff342a2153e5187666b35bba|7e719d5528bfae4749bae43571e4c711e9038ec00f95a07d959804545e1d4f65",
+          "slug": "202612-2612-5-3",
+          "baselineRepairedAt": "2026-12-09T19:04:55.7847976Z"
         }
       }
     }
