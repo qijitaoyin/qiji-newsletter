@@ -1,5 +1,5 @@
 {
-  "cacheBaselineRebuilt": 0,
+  "totalChanged": 14,
   "changedFiles": [
     {
       "issueId": "202612",
@@ -62,7 +62,7 @@
       "fileName": "2612-3-6如是我聞261115日早.docx",
       "relativePath": "202612/2612-3-6如是我聞261115日早.docx",
       "sourceId": "2612-3-6",
-      "stableSignature": "v3|16e3fd04b15ff5ef6b23fd61ad294dd42a70c408f30e63c7d77c8b881b16b6ff|",
+      "stableSignature": "v3|ee33c989ba59e7d8bd811f0cec8fc6f8d171c67a1ded2dfff1b7ac256f2f63ce|",
       "status": "new"
     },
     {
@@ -114,6 +114,6 @@
       "status": "new"
     }
   ],
-  "generatedAt": "2026-12-09T02:46:02.6493704Z",
-  "totalChanged": 14
+  "cacheBaselineRebuilt": 0,
+  "generatedAt": "2026-12-09T03:22:55.4748445Z"
 }
