@@ -1938,14 +1938,13 @@ body.is-review-frame:not(.is-review-mobile-frame) {
 }
 
 .article-inline-image figcaption {
-  border-bottom: 1px solid var(--line);
   color: var(--muted);
   font-family: "Noto Sans TC", "Microsoft JhengHei", Arial, sans-serif;
   font-size: 0.88rem;
   font-weight: 800;
   line-height: 1.6;
   margin-top: 10px;
-  padding-bottom: 10px;
+  text-align: center;
 }
 
 .article-pager {
